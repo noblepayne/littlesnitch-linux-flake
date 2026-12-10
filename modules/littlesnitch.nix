@@ -40,6 +40,8 @@ in {
           "CAP_PERFMON"
           "CAP_SYS_ADMIN"
           "CAP_SYS_RESOURCE"
+          "CAP_SETUID"
+          "CAP_SETGID"
         ];
         MemoryDenyWriteExecute = true;
         NoNewPrivileges = true;
